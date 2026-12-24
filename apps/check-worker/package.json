@@ -1,0 +1,13 @@
+{
+  "name": "@uptime/check-worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit --project tsconfig.test.json",
+    "test": "node --import tsx --test test/*.test.ts"
+  }
+}
